@@ -317,3 +317,6 @@ class TunnelVpnService : VpnService() {
         const val EXTRA_PORT = "port"
         const val EXTRA_PASSWORD = "password"
         co
+        sed -i 's/RECEIVER_NOT_EXPORTED/Context.RECEIVER_NOT_EXPORTED/g' app/src/main/java/com/jingluo/tunnel/MainActivity.kt
+sed -i 's/import android.content.pm.ServiceInfo/import android.content.pm.ServiceInfo\nimport android.app.Service/' app/src/main/java/com/jingluo/tunnel/TunnelVpnService.kt
+sed -i 's/stopForeground(STOP_FOREGROUND_REMOVE)/stopForeground(Service.STOP_FOREGROUND_REMOVE)/g' app/src/main/java/com/jingluo/tunnel/TunnelVpnService.kt
