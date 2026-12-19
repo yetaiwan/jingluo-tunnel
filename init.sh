@@ -24,7 +24,7 @@ FILE_EOF
 cat > build.gradle.kts << 'FILE_EOF'
 plugins {
     id("com.android.application") version "8.5.2" apply false
-    id("org.jetbrains.kotlin.android") version "2.0.0" apply false
+    id("org.jetbrains.kotlin.android") version "1.9.25" apply false
 }
 FILE_EOF
 
